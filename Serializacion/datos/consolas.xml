@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<consolas>
+    <consola id="1">
+        <nombre>ps2</nombre>
+        <capacidadGB>1</capacidadGB>
+        <claveParental>null</claveParental>
+        <mando>
+            <modelo>t</modelo>
+            <inalambrico>true</inalambrico>
+        </mando>
+        <juegos>
+            <juego>
+                <titulo>God of War</titulo>
+                <genero>Acción</genero>
+            </juego>
+            <juego>
+                <titulo>Gran Turismo 7</titulo>
+                <genero>Carreras</genero>
+            </juego>
+        </juegos>
+    </consola>
+    <consola id="2">
+        <nombre>PS3</nombre>
+        <capacidadGB>500</capacidadGB>
+        <claveParental>null</claveParental>
+        <mando>
+            <modelo>PlayControl</modelo>
+            <inalambrico>true</inalambrico>
+        </mando>
+        <juegos>
+            <juego>
+                <titulo>God of War</titulo>
+                <genero>Acción</genero>
+            </juego>
+            <juego>
+                <titulo>Gran Turismo 7</titulo>
+                <genero>Carreras</genero>
+            </juego>
+        </juegos>
+    </consola>
+</consolas>

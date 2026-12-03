@@ -1,0 +1,30 @@
+[
+  {
+    "nombre": "ps2",
+    "capacidadGB": 1,
+    "claveParental_transient": null,
+    "totalConsolas_static": 1,
+    "mando": {
+      "modelo": "t",
+      "inalambrico": true
+    },
+    "juegos": [
+      {"titulo": "God of War", "genero": "Acción"},
+      {"titulo": "Gran Turismo 7", "genero": "Carreras"}
+    ]
+  },
+  {
+    "nombre": "PS3",
+    "capacidadGB": 500,
+    "claveParental_transient": null,
+    "totalConsolas_static": 1,
+    "mando": {
+      "modelo": "PlayControl",
+      "inalambrico": true
+    },
+    "juegos": [
+      {"titulo": "God of War", "genero": "Acción"},
+      {"titulo": "Gran Turismo 7", "genero": "Carreras"}
+    ]
+  }
+]

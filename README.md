@@ -35,3 +35,7 @@ Dato Curioso :" La mascota de Java es Duke "
 * **Descripción:** gestión de productos en productos.csv, desarrolla una aplicación Java de consola llamada GestorProductosRA1.
 ### ☕ Ejercicio 10 : [Ejercicio10](Ejercicio_10/src/main/java/com/mycompany/ejer10gestordecuentacorriente)
 * **Descripción:** Gestor de cuenta corriente.
+  
+### ☕ Ejercicio 11 : [Ejercicio11](Serializacion/src/main/java/com/mycompany/serializacion)
+* **Descripción:** Serializaciom.
+
